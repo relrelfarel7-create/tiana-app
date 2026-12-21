@@ -4,6 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TIANA KLIK</title>
+    <link rel="manifest" href="manifest.webmanifest">
+    <meta name="theme-color" content="#18264F">
+    <link rel="icon" type="image/png" href="icon-192.png">
+    <link rel="apple-touch-icon" href="icon-192.png">
     <!-- Google Fonts: Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -899,6 +903,9 @@
         else pullNow(true);
     } else setSync('off', 'Lokal saja (belum terhubung)');
     window.addEventListener('beforeunload', e => { if (lsGet(LS_DIRTY) && connected()) { e.preventDefault(); e.returnValue = ''; } });
+        if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+        window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+    }
     </script>
 </body>
 </html>
