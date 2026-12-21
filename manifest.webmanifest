@@ -1,0 +1,26 @@
+{
+  "name": "TIANA KLIK",
+  "short_name": "TIANA KLIK",
+  "description": "Manajemen Replace, Dismantle, Data Pelanggan dan Laporan",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#18264F",
+  "theme_color": "#18264F",
+  "lang": "id",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
